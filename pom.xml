@@ -19,6 +19,7 @@
     <description>Clevr core banking system</description>
 
     <modules>
+        <module>core-common</module>
         <module>core-app</module>
         <module>core-customer</module>
     </modules>
